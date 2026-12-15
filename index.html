@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Nyumba – Find a home to rent in Tanzania</title>
+<meta name="claude:search" content="Nyumba (Swahili and English) is a house rental marketplace for Tanzania covering Dar es Salaam, Arusha, Dodoma and Geita. Renters filter homes, see photos, open the map and message landlords on WhatsApp; landlords sign up, post houses with photos and location, and manage them on a dashboard.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f7f6f2;--card:#fff;--text:#1f2420;--muted:#6a716b;--accent:#2f7d5b;--accent-t:#fff;--line:#e3e1da;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#161a17;--card:#202622;--text:#ecefe9;--muted:#9aa39b;--accent:#4fb487;--accent-t:#0f1a14;--line:#2f3631;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#161a17;--card:#202622;--text:#ecefe9;--muted:#9aa39b;--accent:#4fb487;--accent-t:#0f1a14;--line:#2f3631;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.wrap{max-width:900px;margin:0 auto;padding:16px}
+header{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+h1{font-size:1.5rem;margin:0}h1 span{color:var(--accent)}h2{font-size:1.1rem;margin:16px 0 8px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}
+button,.btn{font:inherit;font-size:.9rem;cursor:pointer;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--text);padding:8px 12px;text-decoration:none;display:inline-block}
+.on,.primary{background:var(--accent);color:var(--accent-t);border-color:var(--accent)}
+.filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-bottom:16px}
+input,select,textarea{font:inherit;width:100%;padding:9px 10px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--text)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.pic{font-size:3rem;text-align:center;padding:22px;background:color-mix(in srgb,var(--accent) 14%,var(--card))}
+.strip{display:flex;gap:2px;overflow-x:auto}.strip img{height:160px;width:auto;max-width:none;object-fit:cover}
+.body{padding:12px 14px;display:grid;gap:4px}.price{font-weight:700;font-size:1.15rem}
+.meta{color:var(--muted);font-size:.9rem}.acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+form,.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;display:grid;gap:10px}
+label{font-size:.85rem;color:var(--muted);display:grid;gap:4px}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+#prev{display:flex;gap:6px;overflow-x:auto}#prev img{height:60px;border-radius:8px}
+.empty,.note{color:var(--muted);text-align:center;padding:14px}.err{color:#c0392b;font-size:.9rem}
+.item{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid var(--line)}
+</style>
+</head>
+<body>
+<div class="wrap" id="app"></div>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+<script>
+const L={en:{find:"Find a home",ll:"I’m a landlord",all:"All regions",search:"Search area or title",anyb:"Any bedrooms",max:"Max rent (TSh / month)",none:"No homes match your filters.",wa:"WhatsApp",call:"Call",map:"Map",bed:"bed",bath:"bath",name:"Your name",phone:"Phone (WhatsApp)",pin:"Password (6+ characters)",reg:"Create account",login:"Log in",out:"Log out",hi:"Welcome",mine:"My listings",add:"Add a listing",title:"Listing title",region:"Region",area:"Area",lm:"Exact spot / landmark",gps:"Use my current location",price:"Rent per month (TSh)",beds:"Bedrooms",baths:"Bathrooms",desc:"Description",photos:"Photos (up to 4)",post:"Post listing",del:"Delete",empty:"You have no listings yet.",bad:"Wrong phone or password.",exists:"That phone is already registered.",fill:"Fill in all fields.",loc:"Location saved.",locf:"Couldn’t get location. Type latitude and longitude instead.",lat:"Latitude",lng:"Longitude",full:"Storage is full. Use fewer or smaller photos.",note:"Listings are reviewed by the owner before they go live.",help:"Need help?",ownonly:"This screen is for the owner only. Log in on the landlord tab first.",err:"Something went wrong. Check your connection and try again.",pend:"Pending review",appr:"Approved",rej:"Rejected",owner:"Owner",approve:"Approve",reject:"Reject",nopend:"No listings waiting for review.",opin:"Owner Password (6+ characters)",setpin:"Set owner PIN",sent:"Sent for review. It will appear once the owner approves it."},
+sw:{find:"Tafuta nyumba",ll:"Mwenye nyumba",all:"Mikoa yote",search:"Tafuta eneo au jina",anyb:"Vyumba vyovyote",max:"Kodi ya juu (TSh / mwezi)",none:"Hakuna nyumba zilizopatikana.",wa:"WhatsApp",call:"Piga simu",map:"Ramani",bed:"chumba",bath:"bafu",name:"Jina lako",phone:"Simu (WhatsApp)",pin:"Nenosiri (herufi 6+)",reg:"Fungua akaunti",login:"Ingia",out:"Toka",hi:"Karibu",mine:"Nyumba zangu",add:"Ongeza nyumba",title:"Kichwa cha tangazo",region:"Mkoa",area:"Eneo",lm:"Mahali kamili / alama",gps:"Tumia mahali nilipo",price:"Kodi kwa mwezi (TSh)",beds:"Vyumba vya kulala",baths:"Bafu",desc:"Maelezo",photos:"Picha (hadi 4)",post:"Weka tangazo",del:"Futa",empty:"Bado huna matangazo.",bad:"Simu au nenosiri si sahihi.",exists:"Simu hii imeshasajiliwa.",fill:"Jaza sehemu zote.",loc:"Mahali pamehifadhiwa.",locf:"Imeshindwa kupata mahali. Andika latitudo na longitudo.",lat:"Latitudo",lng:"Longitudo",full:"Hifadhi imejaa. Tumia picha chache au ndogo.",note:"Matangazo hukaguliwa na mmiliki kabla ya kuonekana.",help:"Unahitaji msaada?",ownonly:"Skrini hii ni ya mmiliki tu. Ingia kwanza kwenye ukurasa wa mwenye nyumba.",err:"Hitilafu imetokea. Angalia mtandao na ujaribu tena.",pend:"Inasubiri uhakiki",appr:"Imekubaliwa",rej:"Imekataliwa",owner:"Mmiliki",approve:"Kubali",reject:"Kataa",nopend:"Hakuna matangazo yanayosubiri.",opin:"PIN ya mmiliki (tarakimu 4+)",setpin:"Weka PIN ya mmiliki",sent:"Tangazo limetumwa kwa uhakiki. Litaonekana likikubaliwa."}};
+const R=["Dar es Salaam","Arusha","Dodoma","Geita"];
+const ld=(k,d)=>{try{const x=localStorage.getItem(k);return x?JSON.parse(x):d}catch(e){return d}};
+const sv=(k,x)=>{try{localStorage.setItem(k,JSON.stringify(x));return true}catch(e){return false}};
+let lang=ld("ny_g","en"),tab="b",pics=[],all=[],mineL=[],pend=[],me=null,ldg=true;
+const t=k=>L[lang][k],$=id=>document.getElementById(id),v=id=>$(id).value.trim();
+const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const dig=p=>{p=String(p).replace(/\D/g,"");return p[0]==="0"?"255"+p.slice(1):p};
+const sha=async s=>[...new Uint8Array(await crypto.subtle.digest("SHA-256",new TextEncoder().encode(s)))].map(b=>b.toString(16).padStart(2,"0")).join("");
+const opts=R.map(r=>`<option>${r}</option>`).join("");
+function card(h,own){
+ const ph=(h.pics&&h.pics.length)?`<div class="strip">${h.pics.map(p=>`<img src="${p}" alt="">`).join("")}</div>`:`<div class="pic">${h.icon||"🏠"}</div>`;
+ const q=h.lat!=null?`${Number(h.lat)},${Number(h.lng)}`:encodeURIComponent(`${h.area}, ${h.region}, Tanzania`);
+ const n=dig(h.contact);
+ return `<div class="card">${ph}<div class="body"><div class="price">TSh ${Number(h.price).toLocaleString()}/mo</div><strong>${esc(h.title)}</strong><div class="meta">${esc(h.area)}, ${esc(h.region)} · ${h.beds} ${t("bed")} · ${h.baths} ${t("bath")}</div>${h.lm?`<div class="meta">📍 ${esc(h.lm)}</div>`:""}<div class="meta">${esc(h.desc)}</div>
+ <div class="acts"><a class="btn primary" target="_blank" rel="noopener" href="https://wa.me/${n}">${t("wa")}</a><a class="btn" href="tel:+${n}">${t("call")}</a><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps?q=${q}">${t("map")}</a></div></div></div>`}
+function renderList(){
+ const r=v("rg"),s=v("q").toLowerCase(),b=+v("bd"),m=+v("mx")||1e12;
+ const it=all.filter(h=>(!r||h.region===r)&&(h.title+h.area).toLowerCase().includes(s)&&h.beds>=b&&h.price<=m);
+ $("list").innerHTML=ldg?`<div class="empty">…</div>`:it.length?it.map(h=>card(h)).join(""):`<div class="empty">${t("none")}</div>`}
+function browse(){return `<div class="filters"><select id="rg" onchange="renderList()"><option value="">${t("all")}</option>${opts}</select><input id="q" placeholder="${t("search")}" oninput="renderList()"><select id="bd" onchange="renderList()"><option value="0">${t("anyb")}</option>${[1,2,3,4].map(n=>`<option value="${n}">${n}+</option>`).join("")}</select><input id="mx" type="number" min="0" placeholder="${t("max")}" oninput="renderList()"></div><div class="grid" id="list"></div>`}
+function landlord(){
+ if(!me)return `<form onsubmit="return false"><label>${t("name")}<input id="a-name"></label><label>${t("phone")}<input id="a-phone" inputmode="tel" placeholder="+255 7XX XXX XXX"></label><label>${t("pin")}<input id="a-pin" type="password"></label><div class="err" id="msg"></div><div class="acts"><button class="primary" onclick="authGo(true)">${t("reg")}</button><button onclick="authGo(false)">${t("login")}</button></div><div class="note">${t("note")}</div></form>`;
+ const my=mineL;
+ return `<div class="box"><div class="item"><strong>${t("hi")}, ${esc(me.displayName||me.email.split("@")[0])}</strong><button onclick="out()">${t("out")}</button></div>
+ <h2>${t("mine")}</h2>${my.length?my.map(h=>`<div class="item"><span>${esc(h.title)} · ${esc(h.area)} · TSh ${Number(h.price).toLocaleString()} · <em>${t({pending:"pend",rejected:"rej"}[h.status]||"appr")}</em></span><button onclick="del('${h.id}')">${t("del")}</button></div>`).join(""):`<div class="empty">${t("empty")}</div>`}</div>
+ <h2>${t("add")}</h2><form onsubmit="return add(event)"><label>${t("title")}<input id="f-title" required maxlength="70"></label>
+ <div class="row"><label>${t("region")}<select id="f-region">${opts}</select></label><label>${t("area")}<input id="f-area" required></label></div>
+ <label>${t("lm")}<input id="f-lm" maxlength="100"></label>
+ <div class="row"><label>${t("lat")}<input id="f-lat" inputmode="decimal"></label><label>${t("lng")}<input id="f-lng" inputmode="decimal"></label></div>
+ <button type="button" onclick="gps()">📍 ${t("gps")}</button>
+ <div class="row"><label>${t("price")}<input id="f-price" type="number" min="1" required></label><label>${t("beds")}<input id="f-beds" type="number" min="1" max="12" required></label><label>${t("baths")}<input id="f-baths" type="number" min="1" max="12" required></label></div>
+ <label>${t("desc")}<textarea id="f-desc" rows="3" maxlength="400"></textarea></label>
+ <label>${t("photos")}<input type="file" accept="image/*" multiple onchange="pick(this)"></label><div id="prev"></div>
+ <div class="err" id="msg"></div><button class="primary" type="submit">${t("post")}</button></form>`}
+function render(){
+ document.documentElement.lang=lang;
+ $("app").innerHTML=`<header><h1>Nyum<span>ba</span></h1><div class="tabs"><button class="${tab==="b"?"on":""}" onclick="tab='b';render()">${t("find")}</button><button class="${tab==="l"?"on":""}" onclick="tab='l';render()">${t("ll")}</button><button class="${tab==="o"?"on":""}" onclick="tab='o';render()">${t("owner")}</button><button onclick="lang=lang==='en'?'sw':'en';sv('ny_g',lang);render()">${lang==="en"?"SW":"EN"}</button></div></header>${tab==="b"?browse():tab==="o"?ownerView():landlord()}<div class="note"><strong>${t("help")}</strong><div class="acts" style="justify-content:center"><a class="btn primary" target="_blank" rel="noopener" href="https://wa.me/256708381807">WhatsApp</a><a class="btn" href="tel:+256708381807">+256 708 381807</a><a class="btn" href="mailto:Crepinnyerere9@gmail.com">Crepinnyerere9@gmail.com</a></div></div>`;
+ if(tab==="b")renderList()}
+function pick(inp){pics=[];$("prev").innerHTML="";[...inp.files].slice(0,4).forEach(f=>{const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const s=Math.min(1,640/Math.max(im.width,im.height)),c=document.createElement("canvas");c.width=im.width*s;c.height=im.height*s;c.getContext("2d").drawImage(im,0,0,c.width,c.height);const d=c.toDataURL("image/jpeg",.7);pics.push(d);const i=document.createElement("img");i.src=d;$("prev").appendChild(i)};im.src=r.result};r.readAsDataURL(f)})}
+function gps(){const f=()=>msg(t("locf"));if(!navigator.geolocation)return f();navigator.geolocation.getCurrentPosition(p=>{$("f-lat").value=p.coords.latitude.toFixed(5);$("f-lng").value=p.coords.longitude.toFixed(5);msg(t("loc"))},f)}
+
+const firebaseConfig={apiKey: "AIzaSyBPpXtPKP1_MKFJoUrFp9n1UXi9L9awcts",authDomain: "nyumba-crei.firebaseapp.com",projectId: "nyumba-crei",storageBucket: "nyumba-crei.firebasestorage.app",messagingSenderId: "651621995362",appId: "1:651621995362:web:ca5d9be41ac7b4f355d23b"};
+const OWNER_UID="PASTE_OWNER_UID_HERE";
+firebase.initializeApp(firebaseConfig);
+const auth=firebase.auth(),db=firebase.firestore(),LS=db.collection("listings");
+const isOwner=()=>!!me&&me.uid===OWNER_UID;
+async function grab(qy){try{return(await qy.get()).docs.map(d=>({id:d.id,...d.data()})).sort((a,b)=>(b.created||0)-(a.created||0))}catch(e){return null}}
+async function load(){
+ all=(await grab(LS.where("status","==","ok")))||[];
+ if(me){mineL=(await grab(LS.where("owner","==",me.uid)))||[];pend=isOwner()?((await grab(LS.where("status","==","pending")))||[]):[]}else{mineL=[];pend=[]}
+ ldg=false;render()}
+auth.onAuthStateChanged(u=>{me=u;load()});
+function ownerView(){
+ if(!isOwner())return `<div class="empty">${t("ownonly")}</div>`;
+ return `<div class="box"><strong>${t("pend")} (${pend.length})</strong></div><div class="grid" style="margin-top:14px">${pend.length?pend.map(h=>`<div>${card(h)}<div class="meta">${esc(h.ownerName)} · ${esc(h.contact)}</div><div class="acts"><button class="primary" onclick="rev('${h.id}','ok')">${t("approve")}</button><button onclick="rev('${h.id}','rejected')">${t("reject")}</button></div></div>`).join(""):`<div class="empty">${t("nopend")}</div>`}</div>`}
+async function authGo(reg){
+ const n=v("a-name"),p=dig(v("a-phone")),pw=$("a-pin").value;
+ if(!p||pw.length<6||(reg&&!n))return msg(t("fill"));
+ try{const e=p+"@nyumba.app";
+  if(reg){const c=await auth.createUserWithEmailAndPassword(e,pw);await c.user.updateProfile({displayName:n});me=auth.currentUser;render()}
+  else await auth.signInWithEmailAndPassword(e,pw)}
+ catch(x){msg(x.code==="auth/email-already-in-use"?t("exists"):/password|credential|user-not-found/.test(x.code||"")?t("bad"):t("err"))}}
+function out(){tab="b";auth.signOut()}
+async function del(id){try{await LS.doc(id).delete()}catch(e){}load()}
+async function rev(id,st){try{await LS.doc(id).update({status:st})}catch(e){}load()}
+function msg(s){const m=$("msg");if(m)m.textContent=s}
+async function add(e){e.preventDefault();
+ const la=parseFloat(v("f-lat")),ln=parseFloat(v("f-lng")),ok=!isNaN(la)&&!isNaN(ln);
+ const d={owner:me.uid,ownerName:me.displayName||"",title:v("f-title"),region:v("f-region"),area:v("f-area"),lm:v("f-lm"),price:+v("f-price"),beds:+v("f-beds"),baths:+v("f-baths"),desc:v("f-desc"),contact:"+"+me.email.split("@")[0],pics:pics,lat:ok?la:null,lng:ok?ln:null,icon:"🏠",status:"pending",created:Date.now()};
+ try{await LS.add(d);pics=[];await load();msg(t("sent"))}catch(x){msg(t("full"))}
+ return false}
+render();
+</script>
+</body>
+</html>
