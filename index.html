@@ -5,6 +5,12 @@
 <title>Nyumba – Find a home to rent in Tanzania</title>
 <meta name="claude:search" content="Nyumba (Swahili and English) is a house rental marketplace for Tanzania covering Dar es Salaam, Arusha, Dodoma and Geita. Renters filter homes, see photos, open the map and message landlords on WhatsApp; landlords sign up, post houses with photos and location, and manage them on a dashboard.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#234a3c">
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Nyumba">
 <style>
 :root{--bg:#f7f6f2;--card:#fff;--text:#1f2420;--muted:#6a716b;--accent:#2f7d5b;--accent-t:#fff;--line:#e3e1da;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#161a17;--card:#202622;--text:#ecefe9;--muted:#9aa39b;--accent:#4fb487;--accent-t:#0f1a14;--line:#2f3631;color-scheme:dark}}
@@ -159,6 +165,7 @@ async function rnt(id,val){try{await LS.doc(id).update({rented:val})}catch(e){}l
 async function rpt(id){const r=prompt(t("reportq"));if(!r)return;try{await db.collection("reports").add({listing:id,reason:r.slice(0,200),created:Date.now()});alert(t("reported"))}catch(e){alert(t("err"))}}
 async function rdel(id){try{await db.collection("reports").doc(id).delete()}catch(e){}load()}
 async function gsi(){try{await auth.signInWithPopup(new firebase.auth.GoogleAuthProvider())}catch(e){msg(t("err"))}}
+if("serviceWorker"in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
 render();
 </script>
 </body>
