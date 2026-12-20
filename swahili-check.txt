@@ -221,867 +221,1082 @@ English:   Need help?
 Kiswahili: Unahitaji msaada?
 Better:    
 
-44. [aboutT]
+44. [nearest]
+English:   Nearest to me
+Kiswahili: Karibu nami zaidi
+Better:    
+
+45. [cmpb]
+English:   Compare
+Kiswahili: Linganisha
+Better:    
+
+46. [cmpv]
+English:   Compare listings
+Kiswahili: Linganisha matangazo
+Better:    
+
+47. [cmpclr]
+English:   Clear comparison
+Kiswahili: Futa ulinganisho
+Better:    
+
+48. [cmpmin]
+English:   Pick at least 2 listings to compare.
+Kiswahili: Chagua matangazo angalau 2 ili kulinganisha.
+Better:    
+
+49. [recent]
+English:   Recently viewed
+Kiswahili: Ulizotazama hivi karibuni
+Better:    
+
+50. [showc]
+English:   Show contact
+Kiswahili: Onyesha mawasiliano
+Better:    
+
+51. [feat]
+English:   Featured
+Kiswahili: Imeangaziwa
+Better:    
+
+52. [featT]
+English:   Featured listings
+Kiswahili: Matangazo yaliyoangaziwa
+Better:    
+
+53. [dofeat]
+English:   Feature
+Kiswahili: Angazia
+Better:    
+
+54. [unfeat]
+English:   Unfeature
+Kiswahili: Ondoa kuangaziwa
+Better:    
+
+55. [wantT]
+English:   Looking for a home?
+Kiswahili: Unatafuta nyumba?
+Better:    
+
+56. [wantH]
+English:   Tell landlords what you need
+Kiswahili: Waambie wenye nyumba unachohitaji
+Better:    
+
+57. [wBudget]
+English:   Budget (TSh)
+Kiswahili: Bajeti (TSh)
+Better:    
+
+58. [wNote]
+English:   Anything else? (optional)
+Kiswahili: Kitu kingine? (si lazima)
+Better:    
+
+59. [wSend]
+English:   Post my request
+Kiswahili: Tuma ombi langu
+Better:    
+
+60. [wThx]
+English:   Thank you! Your request will be shown to landlords after an administrator checks it.
+Kiswahili: Asante! Ombi lako litaonyeshwa kwa wenye nyumba baada ya msimamizi kulikagua.
+Better:    
+
+61. [wBad]
+English:   Please add the area, budget, your name and a valid phone number.
+Kiswahili: Tafadhali weka eneo, bajeti, jina lako na namba sahihi ya simu.
+Better:    
+
+62. [wWait]
+English:   You already sent a request. Please try again later.
+Kiswahili: Tayari ulituma ombi. Tafadhali jaribu tena baadaye.
+Better:    
+
+63. [wLogin]
+English:   Landlords: log in to see what renters are looking for.
+Kiswahili: Wenye nyumba: ingia ili kuona wapangaji wanachotafuta.
+Better:    
+
+64. [wNone]
+English:   No requests yet.
+Kiswahili: Hakuna maombi bado.
+Better:    
+
+65. [wList]
+English:   What renters are looking for
+Kiswahili: Wapangaji wanachotafuta
+Better:    
+
+66. [wOwner]
+English:   Requests to check
+Kiswahili: Maombi ya kukagua
+Better:    
+
+67. [tipH]
+English:   Tip
+Kiswahili: Kidokezo
+Better:    
+
+68. [tp_pics]
+English:   add at least 3 photos
+Kiswahili: weka picha angalau 3
+Better:    
+
+69. [tp_dep]
+English:   add the deposit
+Kiswahili: weka amana
+Better:    
+
+70. [tp_lm]
+English:   add a landmark
+Kiswahili: weka alama ya karibu
+Better:    
+
+71. [tp_desc]
+English:   write a longer description
+Kiswahili: andika maelezo marefu zaidi
+Better:    
+
+72. [tp_am]
+English:   tick the amenities
+Kiswahili: chagua huduma zilizopo
+Better:    
+
+73. [tp_gps]
+English:   add the exact location
+Kiswahili: weka mahali kamili
+Better:    
+
+74. [copy]
+English:   Copy
+Kiswahili: Nakili
+Better:    
+
+75. [cover]
+English:   Cover
+Kiswahili: Jalada
+Better:    
+
+76. [fdupP]
+English:   Same photo as
+Kiswahili: Picha ileile kama
+Better:    
+
+77. [fdupD]
+English:   Looks like a duplicate of
+Kiswahili: Inaonekana kama nakala ya
+Better:    
+
+78. [fbad]
+English:   Suspicious wording
+Kiswahili: Maneno ya kutiliwa shaka
+Better:    
+
+79. [statT]
+English:   Statistics
+Kiswahili: Takwimu
+Better:    
+
+80. [stTot]
+English:   All listings
+Kiswahili: Matangazo yote
+Better:    
+
+81. [stOk]
+English:   Live
+Kiswahili: Yanayoonekana
+Better:    
+
+82. [stPen]
+English:   Waiting
+Kiswahili: Yanayosubiri
+Better:    
+
+83. [stWk]
+English:   New this week
+Kiswahili: Mapya wiki hii
+Better:    
+
+84. [backup]
+English:   Download backup
+Kiswahili: Pakua nakala ya akiba
+Better:    
+
+85. [mkadmin]
+English:   Make admin
+Kiswahili: Fanya msimamizi
+Better:    
+
+86. [unadmin]
+English:   Remove admin
+Kiswahili: Ondoa usimamizi
+Better:    
+
+87. [aboutT]
 English:   About Nyumba
 Kiswahili: Kuhusu Nyumba
 Better:    
 
-45. [contactT]
+88. [contactT]
 English:   Contact us
 Kiswahili: Wasiliana nasi
 Better:    
 
-46. [privT]
+89. [privT]
 English:   Privacy Policy
 Kiswahili: Sera ya Faragha
 Better:    
 
-47. [termsT]
+90. [termsT]
 English:   Terms of Use
 Kiswahili: Masharti ya Matumizi
 Better:    
 
-48. [clr]
+91. [clr]
 English:   Clear filters
 Kiswahili: Futa vichujio
 Better:    
 
-49. [banned]
+92. [banned]
 English:   Banned
 Kiswahili: Amezuiwa
 Better:    
 
-50. [stN]
+93. [stN]
 English:   listings
 Kiswahili: matangazo
 Better:    
 
-51. [stV]
+94. [stV]
 English:   verified landlords
 Kiswahili: wenye nyumba waliohakikiwa
 Better:    
 
-52. [hwT]
+95. [hwT]
 English:   How Nyumba works
 Kiswahili: Nyumba inavyofanya kazi
 Better:    
 
-53. [hw1t]
+96. [hw1t]
 English:   Search
 Kiswahili: Tafuta
 Better:    
 
-54. [hw1b]
+97. [hw1b]
 English:   Pick a category and search by place, price and type.
 Kiswahili: Chagua aina na utafute kwa mahali, bei na aina ya mali.
 Better:    
 
-55. [hw2t]
+98. [hw2t]
 English:   Look closely
 Kiswahili: Angalia kwa makini
 Better:    
 
-56. [hw2b]
+99. [hw2b]
 English:   See the photos, details and location on the map.
 Kiswahili: Ona picha, maelezo na mahali kwenye ramani.
 Better:    
 
-57. [hw3t]
+100. [hw3t]
 English:   Contact the owner
 Kiswahili: Wasiliana na mmiliki
 Better:    
 
-58. [hw3b]
+101. [hw3b]
 English:   Message or call on WhatsApp, or send a booking request.
 Kiswahili: Tuma ujumbe au piga simu kwenye WhatsApp, au tuma ombi la kuhifadhi nafasi.
 Better:    
 
-59. [hw4t]
+102. [hw4t]
 English:   See it in person
 Kiswahili: Iona ana kwa ana
 Better:    
 
-60. [hw4b]
+103. [hw4b]
 English:   View the place first. Never pay before you have seen it.
 Kiswahili: Tazama mahali kwanza. Usilipe kabla ya kuona.
 Better:    
 
-61. [guideT]
+104. [guideT]
 English:   How to post
 Kiswahili: Jinsi ya kuweka tangazo
 Better:    
 
-62. [guideH]
+105. [guideH]
 English:   How to post your property
 Kiswahili: Jinsi ya kuweka mali yako
 Better:    
 
-63. [guideB]
+106. [guideB]
 English:   Start posting
 Kiswahili: Anza kuweka tangazo
 Better:    
 
-64. [g1t]
+107. [g1t]
 English:   1. Create your account
 Kiswahili: 1. Fungua akaunti yako
 Better:    
 
-65. [g1b]
+108. [g1b]
 English:   Tap Login | Register at the top, then Create account with your phone number and a password. You can also continue with Google.
 Kiswahili: Bonyeza Ingia | Jisajili juu, kisha Fungua akaunti kwa namba yako ya simu na nenosiri. Unaweza pia kuendelea na Google.
 Better:    
 
-66. [g2t]
+109. [g2t]
 English:   2. Add your listing
 Kiswahili: 2. Weka tangazo lako
 Better:    
 
-67. [g2b]
+110. [g2b]
 English:   Choose the category (Rentals, Short stays, Hotels or Shops & offices) and the type. Write a clear title, like “2-bedroom house in Njiro, Arusha”.
 Kiswahili: Chagua aina ya tangazo (Nyumba za kupangisha, Airbnb, Hoteli au Maduka na ofisi) na aina ya mali. Andika kichwa kilicho wazi, kama “Nyumba ya vyumba 2 Njiro, Arusha”.
 Better:    
 
-68. [g3t]
+111. [g3t]
 English:   3. Take good photos
 Kiswahili: 3. Piga picha nzuri
 Better:    
 
-69. [g3b]
+112. [g3b]
 English:   Use daylight and hold the phone level. Show the outside, living room, bedrooms, kitchen and bathroom. Tidy up first. At least one photo is required, and up to 4 are allowed.
 Kiswahili: Tumia mwanga wa mchana na ushike simu sawasawa. Onyesha nje, sebule, vyumba vya kulala, jiko na bafu. Safisha kwanza. Picha moja angalau inahitajika, na hadi 4 zinaruhusiwa.
 Better:    
 
-70. [g4t]
+113. [g4t]
 English:   4. Write an honest description
 Kiswahili: 4. Andika maelezo ya kweli
 Better:    
 
-71. [g4b]
+114. [g4b]
 English:   Mention water, electricity, security, parking and how far it is from the road, market or school. Add the deposit, minimum lease and the date it is available.
 Kiswahili: Taja maji, umeme, ulinzi, maegesho na umbali kutoka barabarani, sokoni au shuleni. Weka amana, muda wa chini wa mkataba na tarehe inapopatikana.
 Better:    
 
-72. [g5t]
+115. [g5t]
 English:   5. Set the right price
 Kiswahili: 5. Weka bei sahihi
 Better:    
 
-73. [g5b]
+116. [g5b]
 English:   Use the real monthly rent (or the nightly price for short stays and hotels). Homes with a fair price get more messages.
 Kiswahili: Tumia kodi halisi ya mwezi (au bei ya usiku kwa Airbnb na hoteli). Nyumba zenye bei ya haki hupata ujumbe mwingi zaidi.
 Better:    
 
-74. [g6t]
+117. [g6t]
 English:   6. Share the exact location
 Kiswahili: 6. Onyesha mahali kamili
 Better:    
 
-75. [g6b]
+118. [g6b]
 English:   If you are at the house, tap Use my current location. If not, type the area and a landmark people know, like a market or a church.
 Kiswahili: Ukiwa kwenye nyumba, bonyeza Tumia mahali nilipo. Usipokuwepo, andika eneo na alama inayojulikana, kama soko au kanisa.
 Better:    
 
-76. [g7t]
+119. [g7t]
 English:   7. Wait for approval
 Kiswahili: 7. Subiri uidhinishaji
 Better:    
 
-77. [g7b]
+120. [g7b]
 English:   An administrator checks every listing before it goes live. You will see Pending review on your dashboard, and Approved once it is live. We may contact you on WhatsApp.
 Kiswahili: Msimamizi hukagua kila tangazo kabla ya kuonekana. Utaona Inasubiri uhakiki kwenye dashibodi yako, na Imekubaliwa likishaonekana. Tunaweza kukupigia kupitia WhatsApp.
 Better:    
 
-78. [g8t]
+121. [g8t]
 English:   8. Reply fast and keep it fresh
 Kiswahili: 8. Jibu haraka na lifanye jipya
 Better:    
 
-79. [g8b]
+122. [g8b]
 English:   Answer WhatsApp messages quickly. When the place is taken, tap Mark as rented. If a listing is over 30 days old, confirm that it is still available.
 Kiswahili: Jibu ujumbe wa WhatsApp haraka. Mahali pakishachukuliwa, bonyeza Weka kama imepangishwa. Tangazo likizidi siku 30, thibitisha kama bado linapatikana.
 Better:    
 
-80. [g9t]
+123. [g9t]
 English:   Stay safe
 Kiswahili: Kaa salama
 Better:    
 
-81. [g9b]
+124. [g9b]
 English:   Never send money to someone you have not met, and always see the place in person before paying a deposit. Report anything suspicious with the Report button.
 Kiswahili: Usitume pesa kwa mtu ambaye hujakutana naye, na uone mahali mwenyewe kabla ya kulipa amana. Ripoti kitu chochote cha kutiliwa shaka kwa kitufe cha Ripoti.
 Better:    
 
-82. [rvT]
+125. [rvT]
 English:   Reviews
 Kiswahili: Maoni
 Better:    
 
-83. [rvW]
+126. [rvW]
 English:   Write a review
 Kiswahili: Andika maoni
 Better:    
 
-84. [rvR]
+127. [rvR]
 English:   Rating
 Kiswahili: Alama
 Better:    
 
-85. [rvN]
+128. [rvN]
 English:   Your name
 Kiswahili: Jina lako
 Better:    
 
-86. [rvTx]
+129. [rvTx]
 English:   Your experience
 Kiswahili: Uzoefu wako
 Better:    
 
-87. [rvS]
+130. [rvS]
 English:   Send review
 Kiswahili: Tuma maoni
 Better:    
 
-88. [rvThx]
+131. [rvThx]
 English:   Thank you! Your review will appear after an administrator checks it.
 Kiswahili: Asante! Maoni yako yataonekana baada ya msimamizi kuyakagua.
 Better:    
 
-89. [rvNone]
+132. [rvNone]
 English:   No reviews yet.
 Kiswahili: Hakuna maoni bado.
 Better:    
 
-90. [rvDone]
+133. [rvDone]
 English:   You already reviewed this place on this phone.
 Kiswahili: Tayari umeandika maoni kuhusu mahali hapa kwenye simu hii.
 Better:    
 
-91. [rvBad]
+134. [rvBad]
 English:   Please add your name and a short comment (at least 5 letters).
 Kiswahili: Tafadhali weka jina lako na maoni mafupi (angalau herufi 5).
 Better:    
 
-92. [rvPend]
+135. [rvPend]
 English:   Reviews to check
 Kiswahili: Maoni ya kukagua
 Better:    
 
-93. [saved]
+136. [saved]
 English:   Saved
 Kiswahili: Zilizohifadhiwa
 Better:    
 
-94. [det]
+137. [det]
 English:   Details
 Kiswahili: Angalia zaidi
 Better:    
 
-95. [verif]
+138. [verif]
 English:   Verified
 Kiswahili: Imehakikiwa
 Better:    
 
-96. [nophoto]
+139. [nophoto]
 English:   No photos
 Kiswahili: Hakuna picha
 Better:    
 
-97. [nomap]
+140. [nomap]
 English:   The map could not load. Check your connection.
 Kiswahili: Ramani haikupakia. Angalia mtandao.
 Better:    
 
-98. [listv]
+141. [listv]
 English:   List
 Kiswahili: Orodha
 Better:    
 
-99. [mapv]
+142. [mapv]
 English:   Map view
 Kiswahili: Ramani
 Better:    
 
-100. [views]
+143. [views]
 English:   Views
 Kiswahili: Waliotazama
 Better:    
 
-101. [taps]
+144. [taps]
 English:   Contacts
 Kiswahili: Mawasiliano
 Better:    
 
-102. [remind]
+145. [remind]
 English:   This listing is over 30 days old. Is it still available?
 Kiswahili: Tangazo hili lina zaidi ya siku 30. Bado linapatikana?
 Better:    
 
-103. [renew]
+146. [renew]
 English:   Still available
 Kiswahili: Bado linapatikana
 Better:    
 
-104. [lls]
+147. [lls]
 English:   Landlords
 Kiswahili: Wenye nyumba
 Better:    
 
-105. [verify]
+148. [verify]
 English:   Verify
 Kiswahili: Hakiki
 Better:    
 
-106. [unverify]
+149. [unverify]
 English:   Remove badge
 Kiswahili: Ondoa alama
 Better:    
 
-107. [ban]
+150. [ban]
 English:   Ban
 Kiswahili: Zuia
 Better:    
 
-108. [unban]
+151. [unban]
 English:   Unban
 Kiswahili: Ruhusu
 Better:    
 
-109. [needpic]
+152. [needpic]
 English:   Please add at least one photo.
 Kiswahili: Tafadhali weka angalau picha moja.
 Better:    
 
-110. [denied]
+153. [denied]
 English:   You are not allowed to post. Please contact Nyumba help.
 Kiswahili: Huruhusiwi kuweka tangazo. Tafadhali wasiliana na msaada wa Nyumba.
 Better:    
 
-111. [dep]
+154. [dep]
 English:   Deposit
 Kiswahili: Amana
 Better:    
 
-112. [depph]
+155. [depph]
 English:   e.g. 1 month
 Kiswahili: mfano mwezi 1
 Better:    
 
-113. [lease]
+156. [lease]
 English:   Minimum lease (months)
 Kiswahili: Mkataba wa chini (miezi)
 Better:    
 
-114. [leasel]
+157. [leasel]
 English:   Minimum lease
 Kiswahili: Mkataba wa chini
 Better:    
 
-115. [availf]
+158. [availf]
 English:   Available from
 Kiswahili: Inapatikana kuanzia
 Better:    
 
-116. [months]
+159. [months]
 English:   months
 Kiswahili: miezi
 Better:    
 
-117. [gdom]
+160. [gdom]
 English:   This web address is not allowed for Google sign-in yet. Add it in Firebase under Authentication, Settings, Authorized domains.
 Kiswahili: Anwani hii bado haijaruhusiwa kwa kuingia na Google. Mmiliki wa tovuti anapaswa kuiongeza kwenye Firebase (Authentication, Settings, Authorized domains).
 Better:    
 
-118. [gnot]
+161. [gnot]
 English:   Google sign-in is not switched on yet. Turn it on in Firebase under Authentication, Sign-in method.
 Kiswahili: Kuingia kwa Google bado hakijawashwa. Mmiliki wa tovuti anapaswa kukiwasha kwenye Firebase (Authentication, Sign-in method).
 Better:    
 
-119. [gpop]
+162. [gpop]
 English:   Your browser blocked the Google window. Allow pop-ups for this site and try again.
 Kiswahili: Kivinjari chako kimezuia dirisha la Google. Ruhusu madirisha ibukizi kwa tovuti hii kisha ujaribu tena.
 Better:    
 
-120. [stayH1]
+163. [stayH1]
 English:   Find your perfect stay.
 Kiswahili: Pata makazi yako bora.
 Better:    
 
-121. [stayP]
+164. [stayP]
 English:   Homes, hotels and short stays across Tanzania.
 Kiswahili: Nyumba, hoteli na makazi ya muda mfupi kote Tanzania.
 Better:    
 
-122. [shopH1]
+165. [shopH1]
 English:   Find a space for your business.
 Kiswahili: Pata nafasi ya biashara yako.
 Better:    
 
-123. [shopP]
+166. [shopP]
 English:   Shops, offices and stalls to rent across Tanzania.
 Kiswahili: Maduka, ofisi na vibanda vya kupangisha kote Tanzania.
 Better:    
 
-124. [where]
+167. [where]
 English:   Where would you like to stay?
 Kiswahili: Ungependa kukaa wapi?
 Better:    
 
-125. [whatH]
+168. [whatH]
 English:   What are you looking for?
 Kiswahili: Unatafuta nini?
 Better:    
 
-126. [cinL]
+169. [cinL]
 English:   Check-in
 Kiswahili: Kuingia
 Better:    
 
-127. [coutL]
+170. [coutL]
 English:   Check-out
 Kiswahili: Kutoka
 Better:    
 
-128. [gsL]
+171. [gsL]
 English:   Guests
 Kiswahili: Wageni
 Better:    
 
-129. [nguests]
+172. [nguests]
 English:   guests
 Kiswahili: wageni
 Better:    
 
-130. [sAcc]
+173. [sAcc]
 English:   Search accommodation
 Kiswahili: Tafuta malazi
 Better:    
 
-131. [more]
+174. [more]
 English:   More filters
 Kiswahili: Vichujio zaidi
 Better:    
 
-132. [pop]
+175. [pop]
 English:   Popular destinations
 Kiswahili: Maeneo maarufu
 Better:    
 
-133. [res]
+176. [res]
 English:   Available now
 Kiswahili: Yanayopatikana sasa
 Better:    
 
-134. [hLogin]
+177. [hLogin]
 English:   Login
 Kiswahili: Ingia
 Better:    
 
-135. [hReg]
+178. [hReg]
 English:   Register
 Kiswahili: Jisajili
 Better:    
 
-136. [cat]
+179. [cat]
 English:   Category
 Kiswahili: Kundi
 Better:    
 
-137. [c_home]
+180. [c_home]
 English:   Rentals
 Kiswahili: Nyumba za kupangisha
 Better:    
 
-138. [c_stay]
+181. [c_stay]
 English:   Airbnb
 Kiswahili: Airbnb
 Better:    
 
-139. [c_hotel]
+182. [c_hotel]
 English:   Hotels
 Kiswahili: Hoteli na lodge
 Better:    
 
-140. [c_shop]
+183. [c_shop]
 English:   Shops & offices
 Kiswahili: Maduka na ofisi
 Better:    
 
-141. [ty_villa]
+184. [ty_villa]
 English:   Villa
 Kiswahili: Villa
 Better:    
 
-142. [ty_hotel]
+185. [ty_hotel]
 English:   Hotel
 Kiswahili: Hoteli
 Better:    
 
-143. [ty_lodge]
+186. [ty_lodge]
 English:   Lodge
 Kiswahili: Lodge
 Better:    
 
-144. [ty_guest]
+187. [ty_guest]
 English:   Guest house
 Kiswahili: Nyumba ya wageni
 Better:    
 
-145. [ty_shop]
+188. [ty_shop]
 English:   Shop
 Kiswahili: Duka
 Better:    
 
-146. [ty_office]
+189. [ty_office]
 English:   Office
 Kiswahili: Ofisi
 Better:    
 
-147. [ty_kiosk]
+190. [ty_kiosk]
 English:   Kiosk / stall
 Kiswahili: Kibanda / genge
 Better:    
 
-148. [ty_store]
+191. [ty_store]
 English:   Store / warehouse
 Kiswahili: Stoo / ghala
 Better:    
 
-149. [pn]
+192. [pn]
 English:   night
 Kiswahili: usiku
 Better:    
 
-150. [pm]
+193. [pm]
 English:   month
 Kiswahili: mwezi
 Better:    
 
-151. [pricen]
+194. [pricen]
 English:   Price per night (TSh)
 Kiswahili: Bei kwa usiku (TSh)
 Better:    
 
-152. [minn]
+195. [minn]
 English:   Min price (TSh/night)
 Kiswahili: Bei ya chini (TSh/usiku)
 Better:    
 
-153. [maxn]
+196. [maxn]
 English:   Max price (TSh/night)
 Kiswahili: Bei ya juu (TSh/usiku)
 Better:    
 
-154. [guests]
+197. [guests]
 English:   Maximum guests
 Kiswahili: Wageni wengi zaidi
 Better:    
 
-155. [guests2]
+198. [guests2]
 English:   guests
 Kiswahili: wageni
 Better:    
 
-156. [book]
+199. [book]
 English:   Request to book
 Kiswahili: Omba kuhifadhi nafasi
 Better:    
 
-157. [cin]
+200. [cin]
 English:   Check-in
 Kiswahili: Kuingia
 Better:    
 
-158. [cout]
+201. [cout]
 English:   Check-out
 Kiswahili: Kutoka
 Better:    
 
-159. [gst]
+202. [gst]
 English:   Guests
 Kiswahili: Wageni
 Better:    
 
-160. [nts]
+203. [nts]
 English:   nights
 Kiswahili: usiku
 Better:    
 
-161. [sendreq]
+204. [sendreq]
 English:   Send request on WhatsApp
 Kiswahili: Tuma ombi kwa WhatsApp
 Better:    
 
-162. [baddates]
+205. [baddates]
 English:   Choose a check-out date after check-in.
 Kiswahili: Chagua tarehe ya kutoka baada ya kuingia.
 Better:    
 
-163. [hello]
+206. [hello]
 English:   Hello, I’d like to book
 Kiswahili: Habari, ningependa kuhifadhi nafasi katika
 Better:    
 
-164. [cancel]
+207. [cancel]
 English:   Cancel
 Kiswahili: Ghairi
 Better:    
 
-165. [type]
+208. [type]
 English:   Property type
 Kiswahili: Aina ya mali
 Better:    
 
-166. [alltypes]
+209. [alltypes]
 English:   All types
 Kiswahili: Aina zote
 Better:    
 
-167. [amen]
+210. [amen]
 English:   Amenities
 Kiswahili: Huduma
 Better:    
 
-168. [share]
+211. [share]
 English:   Share
 Kiswahili: Shiriki
 Better:    
 
-169. [ty_house]
+212. [ty_house]
 English:   House
 Kiswahili: Nyumba
 Better:    
 
-170. [ty_room]
+213. [ty_room]
 English:   Room
 Kiswahili: Chumba
 Better:    
 
-171. [ty_apt]
+214. [ty_apt]
 English:   Apartment
 Kiswahili: Apartment
 Better:    
 
-172. [ty_studio]
+215. [ty_studio]
 English:   Studio
 Kiswahili: Studio
 Better:    
 
-173. [am_water]
+216. [am_water]
 English:   Water
 Kiswahili: Maji
 Better:    
 
-174. [am_elec]
+217. [am_elec]
 English:   Electricity
 Kiswahili: Umeme
 Better:    
 
-175. [am_fence]
+218. [am_fence]
 English:   Fence
 Kiswahili: Uzio
 Better:    
 
-176. [am_park]
+219. [am_park]
 English:   Parking
 Kiswahili: Maegesho
 Better:    
 
-177. [am_sec]
+220. [am_sec]
 English:   Security
 Kiswahili: Ulinzi
 Better:    
 
-178. [am_furn]
+221. [am_furn]
 English:   Furnished
 Kiswahili: Samani
 Better:    
 
-179. [am_net]
+222. [am_net]
 English:   Internet
 Kiswahili: Intaneti
 Better:    
 
-180. [exl]
+223. [exl]
 English:   Example
 Kiswahili: Mfano
 Better:    
 
-181. [exn]
+224. [exn]
 English:   Example listing: contact details are hidden
 Kiswahili: Tangazo la mfano: mawasiliano yamefichwa
 Better:    
 
-182. [srch]
+225. [srch]
 English:   Search
 Kiswahili: Tafuta
 Better:    
 
-183. [cta1]
+226. [cta1]
 English:   Have a house to rent?
 Kiswahili: Una nyumba ya kupangisha?
 Better:    
 
-184. [cta2]
+227. [cta2]
 English:   Reach people looking for their next home.
 Kiswahili: Wafikie watu wanaotafuta nyumba yao ijayo.
 Better:    
 
-185. [cta3]
+228. [cta3]
 English:   List your property
 Kiswahili: Tangaza mali yako
 Better:    
 
-186. [tag]
+229. [tag]
 English:   Find a home you’ll love.
 Kiswahili: Pata nyumba utakayoipenda.
 Better:    
 
-187. [eyebrow]
+230. [eyebrow]
 English:   Tanzania rental marketplace
 Kiswahili: Soko la nyumba za kupangisha Tanzania
 Better:    
 
-188. [h1]
+231. [h1]
 English:   Find a home you’ll 
 Kiswahili: Pata nyumba 
 Better:    
 
-189. [h1g]
+232. [h1g]
 English:   love.
 Kiswahili: utakayoipenda.
 Better:    
 
-190. [sub]
+233. [sub]
 English:   Discover homes, apartments and rooms for rent across Tanzania.
 Kiswahili: Gundua nyumba, apartment na vyumba vya kupangisha kote Tanzania.
 Better:    
 
-191. [postH]
+234. [postH]
 English:   Post House
 Kiswahili: Tangaza nyumba
 Better:    
 
-192. [minp]
+235. [minp]
 English:   Min price (TSh/month)
 Kiswahili: Kodi ya chini (TSh/mwezi)
 Better:    
 
-193. [edit]
+236. [edit]
 English:   Edit
 Kiswahili: Hariri
 Better:    
 
-194. [rented]
+237. [rented]
 English:   Mark as rented
 Kiswahili: Weka kama imepangishwa
 Better:    
 
-195. [avail]
+238. [avail]
 English:   Mark as available
 Kiswahili: Weka kama inapatikana
 Better:    
 
-196. [rtag]
+239. [rtag]
 English:   Rented
 Kiswahili: Imepangishwa
 Better:    
 
-197. [newest]
+240. [newest]
 English:   Newest first
 Kiswahili: Mpya kwanza
 Better:    
 
-198. [plow]
+241. [plow]
 English:   Price: low to high
 Kiswahili: Bei: ndogo hadi kubwa
 Better:    
 
-199. [phigh]
+242. [phigh]
 English:   Price: high to low
 Kiswahili: Bei: kubwa hadi ndogo
 Better:    
 
-200. [report]
+243. [report]
 English:   Report
 Kiswahili: Ripoti
 Better:    
 
-201. [reportq]
+244. [reportq]
 English:   Why are you reporting this listing?
 Kiswahili: Kwa nini unaripoti tangazo hili?
 Better:    
 
-202. [reported]
+245. [reported]
 English:   Thank you. An administrator will review it.
 Kiswahili: Asante. Msimamizi atalikagua.
 Better:    
 
-203. [gsign]
+246. [gsign]
 English:   Continue with Google
 Kiswahili: Endelea na Google
 Better:    
 
-204. [contact]
+247. [contact]
 English:   Contact phone (WhatsApp)
 Kiswahili: Simu ya mawasiliano (WhatsApp)
 Better:    
 
-205. [save]
+248. [save]
 English:   Save changes
 Kiswahili: Hifadhi mabadiliko
 Better:    
 
-206. [reps]
+249. [reps]
 English:   Reports
 Kiswahili: Ripoti
 Better:    
 
-207. [ownonly]
+250. [ownonly]
 English:   This screen is for the administrator only. Log in first with the administrator account.
 Kiswahili: Skrini hii ni ya msimamizi tu. Ingia kwanza kwa akaunti ya msimamizi.
 Better:    
 
-208. [err]
+251. [err]
 English:   Something went wrong. Check your connection and try again.
 Kiswahili: Hitilafu imetokea. Angalia mtandao na ujaribu tena.
 Better:    
 
-209. [pend]
+252. [pend]
 English:   Pending review
 Kiswahili: Inasubiri uhakiki
 Better:    
 
-210. [appr]
+253. [appr]
 English:   Approved
 Kiswahili: Imekubaliwa
 Better:    
 
-211. [rej]
+254. [rej]
 English:   Rejected
 Kiswahili: Imekataliwa
 Better:    
 
-212. [owner]
+255. [owner]
 English:   Admin
 Kiswahili: Msimamizi
 Better:    
 
-213. [approve]
+256. [approve]
 English:   Approve
 Kiswahili: Kubali
 Better:    
 
-214. [reject]
+257. [reject]
 English:   Reject
 Kiswahili: Kataa
 Better:    
 
-215. [nopend]
+258. [nopend]
 English:   No listings waiting for review.
 Kiswahili: Hakuna matangazo yanayosubiri.
 Better:    
 
-216. [sent]
+259. [sent]
 English:   Sent for review. It will appear once an administrator approves it.
 Kiswahili: Tangazo limetumwa kwa uhakiki. Litaonekana msimamizi akilikubali.
 Better:    
@@ -1091,108 +1306,108 @@ PART 2: ABOUT, CONTACT, PRIVACY AND TERMS PAGES / SEHEMU 2: KURASA ZA MAELEZO
 
 === About ===
 
-217. Who we are / Sisi ni nani
+260. Who we are / Sisi ni nani
 English:   Nyumba helps people across Tanzania find homes, short stays, hotels and shops to rent, and helps owners and landlords reach them.
 Kiswahili: Nyumba inawasaidia watu kote Tanzania kupata nyumba, makazi ya muda mfupi, hoteli na maduka ya kupangisha, na inawasaidia wamiliki wa mali kuwafikia.
 Better:    
 
-218. How it works / Inavyofanya kazi
+261. How it works / Inavyofanya kazi
 English:   Owners post their property with photos and a location. We check each listing before it appears. Renters search, contact the owner on WhatsApp or by phone, and view the place in person.
 Kiswahili: Wamiliki huweka mali yao pamoja na picha na mahali ilipo. Tunakagua kila tangazo kabla halijaonekana. Wapangaji hutafuta, huwasiliana na mmiliki kupitia WhatsApp au simu, na kuiona mali ana kwa ana.
 Better:    
 
-219. What we care about / Tunachojali
+262. What we care about / Tunachojali
 English:   Honest listings, real photos and safe renting. Use the Report button if something looks wrong, and we will look into it.
 Kiswahili: Matangazo ya kweli, picha halisi na upangishaji salama. Tumia kitufe cha Ripoti ukiona kitu kisicho sawa, nasi tutakichunguza.
 Better:    
 
 === Contact ===
 
-220. Landlords / Wenye nyumba
+263. Landlords / Wenye nyumba
 English:   Need help posting or editing a listing? Message us on WhatsApp and we will help you.
 Kiswahili: Unahitaji msaada wa kuweka au kubadilisha tangazo? Tutumie ujumbe kwenye WhatsApp nasi tutakusaidia.
 Better:    
 
-221. Renters and guests / Wapangaji na wageni
+264. Renters and guests / Wapangaji na wageni
 English:   Found a problem with a listing, or need help contacting an owner? Tell us and we will help.
 Kiswahili: Umeona tatizo kwenye tangazo, au unahitaji msaada wa kuwasiliana na mmiliki? Tuambie nasi tutakusaidia.
 Better:    
 
 === Privacy Policy ===
 
-222. Last updated / Imesasishwa mwisho
+265. Last updated / Imesasishwa mwisho
 English:   December 2026
 Kiswahili: Desemba 2026
 Better:    
 
-223. What we collect / Tunachokusanya
+266. What we collect / Tunachokusanya
 English:   When you create a landlord account we collect your name, phone number and password. When you post a listing we collect the details you enter, your photos and the location you give. If you write a review we collect your name and comment. If you continue with Google, we receive your name and email address from Google.
 Kiswahili: Unapofungua akaunti ya mwenye nyumba tunakusanya jina lako, namba ya simu na nenosiri. Unapoweka tangazo tunakusanya maelezo unayoandika, picha zako na mahali unapotaja. Ukiandika maoni tunakusanya jina lako na maoni yako. Ukiendelea na Google, tunapokea jina lako na barua pepe kutoka Google.
 Better:    
 
-224. How we use it / Tunavyotumia
+267. How we use it / Tunavyotumia
 English:   To run Nyumba: to show your listings, let renters contact you, check listings and reviews, and keep the service safe. Your phone number is shown on your listing so renters can reach you.
 Kiswahili: Kuendesha Nyumba: kuonyesha matangazo yako, kuruhusu wapangaji kuwasiliana nawe, kukagua matangazo na maoni, na kuweka huduma salama. Namba yako ya simu huonekana kwenye tangazo lako ili wapangaji wakufikie.
 Better:    
 
-225. Where it is stored / Inapohifadhiwa
+268. Where it is stored / Inapohifadhiwa
 English:   Your information is stored with Google Firebase. Your saved favorites and language choice are kept only on your own phone.
 Kiswahili: Taarifa zako huhifadhiwa kwenye Google Firebase. Nyumba ulizohifadhi na lugha uliyochagua huhifadhiwa kwenye simu yako tu.
 Better:    
 
-226. Sharing / Kushiriki
+269. Sharing / Kushiriki
 English:   We do not sell your information. Listing details, photos and your contact number can be seen by anyone who views your listing.
 Kiswahili: Hatuuzi taarifa zako. Maelezo ya tangazo, picha na namba yako ya mawasiliano vinaweza kuonekana na yeyote anayeangalia tangazo lako.
 Better:    
 
-227. Your choices / Chaguo zako
+270. Your choices / Chaguo zako
 English:   You can edit or delete your listings at any time. To ask us to delete your account or your information, contact us using the details on the Contact page.
 Kiswahili: Unaweza kubadilisha au kufuta matangazo yako wakati wowote. Ili kuomba tufute akaunti au taarifa zako, wasiliana nasi kupitia ukurasa wa Wasiliana nasi.
 Better:    
 
-228. Changes / Mabadiliko
+271. Changes / Mabadiliko
 English:   We may update this policy from time to time. The date at the top shows the latest version.
 Kiswahili: Tunaweza kusasisha sera hii mara kwa mara. Tarehe iliyo juu inaonyesha toleo la hivi karibuni.
 Better:    
 
 === Terms of Use ===
 
-229. Using Nyumba / Kutumia Nyumba
+272. Using Nyumba / Kutumia Nyumba
 English:   Nyumba is a platform that connects people looking for homes, stays, hotels and shops with their owners. Nyumba does not own or manage the properties and is not part of any rental or booking agreement.
 Kiswahili: Nyumba ni jukwaa linalowaunganisha watu wanaotafuta nyumba, makazi, hoteli na maduka na wamiliki wake. Nyumba haimiliki wala kusimamia mali hizo, na haihusiki na makubaliano yoyote ya upangishaji au uhifadhi wa nafasi.
 Better:    
 
-230. Landlords and owners / Wenye nyumba na wamiliki
+273. Landlords and owners / Wenye nyumba na wamiliki
 English:   You must be the owner of the property or have permission to advertise it. Give accurate details, use real photos of the place, keep availability up to date and do not post misleading or illegal listings.
 Kiswahili: Lazima uwe mmiliki wa mali au uwe na ruhusa ya kuitangaza. Toa maelezo sahihi, tumia picha halisi za mahali, sasisha upatikanaji, na usiweke matangazo ya kupotosha au yasiyo halali.
 Better:    
 
-231. Renters and guests / Wapangaji na wageni
+274. Renters and guests / Wapangaji na wageni
 English:   See the place in person and check who you are dealing with before you pay anything. Never send money to someone you have not met. Any agreement is between you and the owner.
 Kiswahili: Uone mahali ana kwa ana na ujue unayeshughulika naye kabla ya kulipa chochote. Usitume pesa kwa mtu ambaye hujakutana naye. Makubaliano yoyote ni kati yako na mmiliki.
 Better:    
 
-232. Reviews / Maoni
+275. Reviews / Maoni
 English:   Reviews must be honest and based on your own experience. We may remove reviews that are false, abusive or unrelated.
 Kiswahili: Maoni lazima yawe ya kweli na yatokane na uzoefu wako mwenyewe. Tunaweza kuondoa maoni ya uongo, ya matusi au yasiyohusika.
 Better:    
 
-233. Approval and removal / Kukagua na kuondoa
+276. Approval and removal / Kukagua na kuondoa
 English:   We may check, reject or remove listings, reviews and accounts that break these terms or look unsafe.
 Kiswahili: Tunaweza kukagua, kukataa au kuondoa matangazo, maoni na akaunti zinazokiuka masharti haya au zinazoonekana si salama.
 Better:    
 
-234. No guarantees / Hakuna uhakika
+277. No guarantees / Hakuna uhakika
 English:   We try to keep information correct, but we cannot guarantee listings, prices, availability or the behavior of owners and guests. The Verified badge means we contacted the landlord. It is not a guarantee.
 Kiswahili: Tunajitahidi taarifa ziwe sahihi, lakini hatuwezi kuhakikisha matangazo, bei, upatikanaji wala tabia ya wamiliki na wageni. Alama ya Imehakikiwa inamaanisha tumewasiliana na mwenye nyumba, si dhamana.
 Better:    
 
-235. Payments / Malipo
+278. Payments / Malipo
 English:   Nyumba does not currently take payments. Do not pay anyone through Nyumba.
 Kiswahili: Nyumba kwa sasa haipokei malipo. Usilipe mtu yeyote kupitia Nyumba.
 Better:    
 
-236. Changes / Mabadiliko
+279. Changes / Mabadiliko
 English:   We may update these terms. By continuing to use Nyumba you agree to the latest version.
 Kiswahili: Tunaweza kusasisha masharti haya. Ukiendelea kutumia Nyumba, unakubali toleo la hivi karibuni.
 Better:    
